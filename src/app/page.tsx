@@ -5,17 +5,19 @@ const Home = () => {
   const jobs = getJobs();
 
   return (
-    <div className="job-archive">
-      <div className="job-archive__inner">
+    <div className="page-body">
+      <div className="job-archive">
+        <div className="job-archive__inner">
 
-        <div className="job-archive__header">
-          <h1 className="job-archive__title">おすすめ求人一覧</h1>
-        </div>
+          <div className="job-archive__header">
+            <h1 className="job-archive__title">おすすめ求人一覧</h1>
+          </div>
 
-        <div className="job-list">
-          {jobs.map((job) => (
-            <JobCard key={job.id} job={job} />
-          ))}
+          <div className="job-list">
+            {jobs.map((job) => (
+              <JobCard key={job.id} job={job} />
+            ))}
+          </div>
         </div>
       </div>
     </div>
