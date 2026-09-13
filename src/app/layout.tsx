@@ -27,11 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
-        <Header />
-        <main className="site-main">
+        <div className="site">
+          <Header />
           {children}
-        </main>
-        <Footer />
+          <Footer />
+        </div>
       </body>
     </html>
   );
