@@ -1,21 +1,23 @@
 import { getJobs } from "@/lib/jobs";
+import JobCard from "@/components/JobCard";
 
 const Home = () => {
   const jobs = getJobs();
 
   return (
-    <div>
-      <h1>Job Listings</h1>
-      <ul>
-        {jobs.map((job) => (
-          <li key={job.id}>
-            <h2>{job.title}</h2>
-            <p>Employment Type: {job.employmentType}</p>
-            <p>Job Type: {job.jobType}</p>
-            <p>Area: {job.area.join(', ')}</p>
-          </li>
-        ))}
-      </ul>
+    <div className="job-archive">
+      <div className="job-archive__inner">
+
+        <div className="job-archive__header">
+          <h1 className="job-archive__title">おすすめ求人一覧</h1>
+        </div>
+
+        <div className="job-list">
+          {jobs.map((job) => (
+            <JobCard key={job.id} job={job} />
+          ))}
+        </div>
+      </div>
     </div>
   );
 };
