@@ -24,4 +24,8 @@ export type EmploymentType =
     employmentType: EmploymentType;
     jobType: JobType;
     area: string[];
+    youtubeId?: string;
+    companyName: string;
+    location: string;
+    salary: string;
   }
