@@ -36,3 +36,7 @@ export const getJobs = (): Job[] => {
     },
   ];
 };
+
+export const getJobById = (id: string): Job | undefined => {
+  return getJobs().find((job) => job.id === id);
+}

@@ -28,4 +28,16 @@ export type EmploymentType =
     companyName: string;
     location: string;
     salary: string;
+    companyLogo?: string;
+    thumbnailImg?: string;
+    jobDescription?: string;
+    workingHours?: string;
+    holidays?: string;
+    probation?: string;
+    benefits?: string;
+    companyAbout?: string;
+    companyFounded?: string;
+    companyEmployees?: string;
+    companyCapital?: string;
+    companyBusiness?: string;
   }

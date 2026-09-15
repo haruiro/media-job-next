@@ -1654,7 +1654,7 @@ textarea {
   }
   .job-detail__sp-apply {
     display: block;
-    position: fixed;
+    position: sticky;
     bottom: 0;
     left: 0;
     width: 100%;
