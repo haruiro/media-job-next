@@ -1,4 +1,5 @@
 import type { Job } from '@/types/job';
+import type { Company } from '@/types/job';
 
 export const getJobs = (): Job[] => {
   return [
@@ -9,9 +10,11 @@ export const getJobs = (): Job[] => {
       jobType: 'IT・エンジニア',
       area: ['東京都', '神奈川県', '埼玉県', '千葉県'],
       youtubeId: 'aqz-KE-bpKQ',
-      companyName: '株式会社サンプル',
       location: '東京都渋谷区',
       salary: '月給30万円〜50万円',
+      company: {
+        name: '株式会社サンプル',
+      },
     },
     {
       id: '2',
@@ -20,9 +23,11 @@ export const getJobs = (): Job[] => {
       jobType: '営業・販売',
       area: ['大阪府', '兵庫県', '京都府'],
       youtubeId: 'aqz-KE-bpKQ',
-      companyName: '株式会社ABC',
       location: '大阪府大阪市',
       salary: '月給25万円〜40万円',
+      company: {
+        name: '株式会社ABC',
+      },
     },
     {
       id: '3',
@@ -30,9 +35,11 @@ export const getJobs = (): Job[] => {
       employmentType: 'アルバイト・パート',
       jobType: 'クリエイティブ・デザイン',
       area: ['東京都', '神奈川県'],
-      companyName: '株式会社XYZ',
       location: '東京都港区',
       salary: '時給1,200円〜1,800円',
+      company: {
+        name: '株式会社XYZ',
+      },
     },
   ];
 };

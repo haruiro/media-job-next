@@ -16,15 +16,15 @@ const JobDetail = ({ job }: Props) => {
           {/* ヘッダー */}
             <div className="job-detail__header">
               <div className="job-detail__logo-wrap">
-                {job.companyLogo ? (
-                  <img src={job.companyLogo} alt="Company Logo" className="job-detail__logo" />
+                {job.company.logo ? (
+                  <img src={job.company.logo} alt="Company Logo" className="job-detail__logo" />
                 ) : (
                   <div className="job-detail__logo-placeholder">ロゴ</div>
                 )}
               </div>
               <div className="job-detail__header-info">
                 <h1 className="job-detail__title">{job.title}</h1>
-                <p className="job-detail__company">{job.companyName}</p>
+                <p className="job-detail__company">{job.company.name}</p>
               </div>
             </div>
 
@@ -126,10 +126,10 @@ const JobDetail = ({ job }: Props) => {
               <h2 className="job-detail__section-title">会社概要</h2>
               <table className="job-detail__table">
                 <tbody>
-                  {job.companyAbout && (
+                  {job.company.about && (
                     <tr>
                       <th>■会社について</th>
-                      <td>{job.companyAbout}</td>
+                      <td>{job.company.about}</td>
                     </tr>
                   )}
                   <tr>
@@ -138,33 +138,33 @@ const JobDetail = ({ job }: Props) => {
                       <dl className="job-detail__dl">
                         <div className="job-detail__dl-row">
                           <dt>会社名</dt>
-                          <dd>{job.companyName}</dd>
+                          <dd>{job.company.name}</dd>
                         </div>
-                        {job.companyFounded && (
+                        {job.company.founded && (
                           <div className="job-detail__dl-row">
                             <dt>設立</dt>
-                            <dd>{job.companyFounded}</dd>
+                            <dd>{job.company.founded}</dd>
                           </div>
                         )}
 
-                        {job.companyEmployees && (
+                        {job.company.employees && (
                           <div className="job-detail__dl-row">
                             <dt>従業員数</dt>
-                            <dd>{job.companyEmployees}</dd>
+                            <dd>{job.company.employees}</dd>
                           </div>
                         )}
 
-                        {job.companyCapital && (
+                        {job.company.capital && (
                         <div className="job-detail__dl-row">
                           <dt>資本金</dt>
-                          <dd>{job.companyCapital}</dd>
+                          <dd>{job.company.capital}</dd>
                         </div>
                         )}
 
-                        {job.companyBusiness && (
+                        {job.company.business && (
                           <div className="job-detail__dl-row">
                             <dt>事業内容</dt>
-                            <dd>{job.companyBusiness}</dd>
+                            <dd>{job.company.business}</dd>
                           </div>
                         )}
                       </dl>
@@ -180,15 +180,15 @@ const JobDetail = ({ job }: Props) => {
             <div className="job-detail__sidebar-card">
 
               <div className="job-detail__sidebar-logo">
-                {job.companyLogo ? (
-                  <img src={job.companyLogo} alt="Company Logo" className="job-detail__logo" />
+                {job.company.logo ? (
+                  <img src={job.company.logo} alt="Company Logo" className="job-detail__logo" />
                 ) : (
                   <div className="job-detail__logo-placeholder">ロゴ</div>
                 )}
               </div>
 
               <p className="job-detail__sidebar-title">{job.title}</p>
-              <p className="job-detail__sidebar-company">{job.companyName}</p>
+              <p className="job-detail__sidebar-company">{job.company.name}</p>
 
               <ul className="job-detail__sidebar-meta">
                 <li className="job-detail__sidebar-meta-item">
@@ -226,7 +226,7 @@ const JobDetail = ({ job }: Props) => {
                 )}
               </ul>
 
-              <ApplyButton companyName={job.companyName} className="btn--main job-detail__apply-btn" />
+              <ApplyButton companyName={job.company.name} className="btn--main job-detail__apply-btn" />
             </div>
           </aside>
         </div>

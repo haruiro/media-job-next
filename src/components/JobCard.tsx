@@ -19,7 +19,7 @@ const JobCard = ({ job }: Props) => {
         <div className="job-card__body">
           <div>
             <h2 className="job-card__title">{job.title}</h2>
-            <p className="job-card__company">{job.companyName}</p>
+            <p className="job-card__company">{job.company.name}</p>
           </div>
           <ul className="job-card__meta">
             <li className="job-card__meta-item">

@@ -24,7 +24,7 @@ const JobDetailPage = async ({ params }: JobPageProps) => {
 
       {/* SP固定応募ボタン */}
       <div className="job-detail__sp-apply">
-        <ApplyButton companyName={job.companyName} className="btn--primary job-detail__sp-apply-btn" />
+        <ApplyButton companyName={job.company.name} className="btn--primary job-detail__sp-apply-btn" />
       </div>
 
     </main>
