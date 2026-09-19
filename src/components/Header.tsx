@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link"
 import { useState, useEffect } from "react";
 
 const Header = () => {
@@ -35,10 +36,10 @@ const Header = () => {
           </div>
 
           <ul id="primary-menu" className="site-header__menu">
-            <li><a href="">Top</a></li>
-            <li><a href="">About</a></li>
+            <Link href="/">Top</Link>
+            <Link href="/about">About</Link>
           </ul>
-          <a href="" className="btn btn--main">求人広告掲載</a>
+          <a href="" className="btn btn--main">Post a Job</a>
         </nav>
 
         <button className={`menu-toggle ${isMenuOpen ? 'is-active' : ''}`}
