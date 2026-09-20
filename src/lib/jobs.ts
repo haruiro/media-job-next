@@ -1,44 +1,76 @@
 import type { Job } from '@/types/job';
-import type { Company } from '@/types/job';
 
 export const getJobs = (): Job[] => {
   return [
     {
       id: '1',
       title: 'Java Developer',
-      employmentType: '正社員',
-      jobType: 'IT・エンジニア',
-      area: ['東京都', '神奈川県', '埼玉県', '千葉県'],
+      employmentType: 'Full-time',
+      jobType: 'IT & Enginnering',
+      area: ['Alberta', 'British Columbia', 'Ontario', 'Quebec'],
       youtubeId: 'aqz-KE-bpKQ',
-      location: '東京都渋谷区',
-      salary: '月給30万円〜50万円',
+      location: 'Calgary, AB',
+      salary: '$90,000–$120,000 per year',
       company: {
-        name: '株式会社サンプル',
+        name: 'Sample Software Inc.',
       },
+      isRecommended: true,
+      priority: 1
     },
     {
       id: '2',
       title: 'Sales Associate',
-      employmentType: '契約社員',
-      jobType: '営業・販売',
-      area: ['大阪府', '兵庫県', '京都府'],
+      employmentType: 'Contract',
+      jobType: 'Sales & Retail',
+      area: ['Ontario', 'Quebec', 'Nova Scotia'],
       youtubeId: 'aqz-KE-bpKQ',
-      location: '大阪府大阪市',
-      salary: '月給25万円〜40万円',
+      location: 'Toronto, ON',
+      salary: '$45,000–$60,000 per year',
       company: {
-        name: '株式会社ABC',
+        name: 'Sample Retail Ltd.',
       },
+      isRecommended: true,
+      priority: 2
     },
     {
       id: '3',
       title: 'Graphic Designer',
-      employmentType: 'アルバイト・パート',
-      jobType: 'クリエイティブ・デザイン',
-      area: ['東京都', '神奈川県'],
-      location: '東京都港区',
-      salary: '時給1,200円〜1,800円',
+      employmentType: 'Part-time',
+      jobType: 'Creative & Design',
+      area: ['British Columbia', 'Alberta'],
+      location: 'Vancouver, BC',
+      salary: '$25–$35 per hour',
       company: {
-        name: '株式会社XYZ',
+        name: 'Demo Studio Co.',
+      },
+      isRecommended: true,
+      priority: 3
+    },
+    {
+      id: '4',
+      title: 'Registered Nurse',
+      employmentType: 'Full-time',
+      jobType: 'Healthcare',
+      area: ['Ontario'],
+      youtubeId: 'aqz-KE-bpKQ',
+      location: 'Toronto, ON',
+      salary: '$38–$52 per hour',
+      company: {
+        name: 'Sample Community Clinic',
+      },
+      isRecommended: true,
+      priority: 4,
+    },
+    {
+      id: '5',
+      title: 'Line Cook',
+      employmentType: 'Part-time',
+      jobType: 'Food & Hospitality',
+      area: ['British Columbia'],
+      location: 'Vancouver, BC',
+      salary: '$20–$24 per hour',
+      company: {
+        name: 'Sample & Salt Kitchen',
       },
     },
   ];

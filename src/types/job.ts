@@ -1,22 +1,22 @@
 export type EmploymentType =
-  | '正社員'
-  | '契約社員'
-  | '派遣社員'
-  | 'アルバイト・パート'
-  | '業務委託'
-  | 'インターン';
+  | 'Full-time'
+  | 'Contract'
+  | 'Temporary'
+  | 'Part-time'
+  | 'Freelance'
+  | 'Internship';
 
   export type JobType =
-  | '営業・販売'
-  | 'IT・エンジニア'
-  | 'クリエイティブ・デザイン'
-  | '事務・管理'
-  | '医療・介護'
-  | '建設・不動産'
-  | '教育・保育'
-  | '製造・物流'
-  | '飲食・サービス'
-  | 'その他';
+  | 'Sales & Retail'
+  | 'IT & Enginnering'
+  | 'Creative & Design'
+  | 'Administration'
+  | 'Healthcare'
+  | 'Construction & Real Estate'
+  | 'Education & Childcare'
+  | 'Manufacturing & Logistics'
+  | 'Food & Hospitality'
+  | 'Other';
 
   export type Job = {
     id: string;
@@ -41,6 +41,8 @@ export type EmploymentType =
     // companyCapital?: string;
     // companyBusiness?: string;
     company: Company;
+    isRecommended?: boolean;
+    priority?: number;
   }
 
   export type Company = {
