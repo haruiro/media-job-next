@@ -37,6 +37,7 @@ const Header = () => {
 
           <ul id="primary-menu" className="site-header__menu">
             <Link href="/">Top</Link>
+            <Link href="/jobs">Jobs</Link>
             <Link href="/about">About</Link>
           </ul>
           <a href="" className="btn btn--main">Post a Job</a>

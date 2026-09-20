@@ -16,7 +16,7 @@ const JobDetailPage = async ({ params }: JobPageProps) => {
 
   return (
     <main className="site-main">
-      <Breadcrumb items={[{ label: "おすすめ求人一覧", href: "/" }, { label: job.title }]} />
+      <Breadcrumb items={[{ label: "Job Listing", href: "/jobs" }, { label: job.title }]} />
 
       <div className="page-body">
         <JobDetail job={job} />
