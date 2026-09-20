@@ -955,7 +955,7 @@ textarea {
 }
 .hero__content {
   position: absolute;
-  top: 56%;
+  top: 46%;
 }
 .hero__content-item {
   background: rgba(255, 255, 255, 0.8);
@@ -966,7 +966,6 @@ textarea {
   font-weight: 700;
   color: #342E2E;
   letter-spacing: 0.05em;
-  line-height: 1;
   margin: 0;
 }
 .hero__title-highlight {
